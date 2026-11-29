@@ -23,10 +23,25 @@ function getBoliviaDate() {
 
 // Contenido de las 24 sorpresas
 const surprises = [
-    {
-        title: "Empecemos nuestra Navidad ❤️",
+     {
+        title: "Una bienvenida para ti, Danahi ❤️",
         icon: "💌",
-        message: "Danahi, hoy comienza algo que preparé especialmente para ti. Durante 24 días quiero regalarte pequeños motivos para sonreír y recordarte lo importante que eres para mí.\n\nBienvenida a nuestro diciembre especial."
+        special: true,
+        message: `Mi Danahi:
+
+Bienvenida a diciembre, mi amor. ❤️
+
+Este año quiero regalarte algo diferente: 24 días llenos de pequeños detalles que preparé pensando en ti.
+
+Cada día encontrarás una sorpresa. Algunas tendrán recuerdos, otras promesas, canciones, juegos y palabras que quizás no siempre sé cómo decirte.
+
+No sé si podré hacer que todos tus días sean perfectos, pero sí quiero ser alguien que tenga motivos para hacerte sonreír.
+
+Así que abre una casilla cada día y déjame recordarte cuánto significas para mí.
+
+Con todo mi amor,
+
+Alex ❤️`
     },
     {
         title: "Una de mis razones favoritas",
