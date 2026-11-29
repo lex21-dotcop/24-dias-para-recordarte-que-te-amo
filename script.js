@@ -62,11 +62,27 @@ Eres mi casualidad favorita. ❤️
 Alex`
 },
 
-    {
-        title: "Una sonrisa que amo",
-        icon: "😊",
-        message: "Si pudiera guardar un sonido para escucharlo todos los días, sería tu risa. Nunca dejes de sonreír, mi amor."
-    },
+    
+{
+    title: "Una sonrisa que amo ❤️",
+    icon: "😊",
+    message: `Danahi:
+
+Hay algo de ti que quisiera poder guardar para siempre: tu sonrisa.
+
+Me gusta verte feliz, escucharte reír y saber que, aunque sea por un instante, puedo ser parte de esa felicidad.
+
+Quizás no te lo digo todos los días, pero tu sonrisa tiene esa capacidad de cambiarme el ánimo y hacer que cualquier momento se vuelva especial.
+
+Quiero seguir coleccionando momentos contigo, fotografías, ocurrencias y razones para verte sonreír.
+
+Y si algún día olvidas lo maravillosa que eres, espero poder recordártelo.
+
+Nunca dejes de sonreír, mi amor.
+
+Alex ❤️`
+},
+
     {
         title: "Nuestra canción",
         icon: "🎵",
