@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fce4ec">
+    <title>24 días para recordarte cuánto te amo ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snow" aria-hidden="true"></div>
+
+    <header class="hero">
+        <div class="decoration">🎄 ✨ ❄️ ✨ 🎄</div>
+
+        <p class="subtitle">UN DICIEMBRE MUY ESPECIAL</p>
+
+        <h1>Para ti, Danahi ❤️</h1>
+
+        <p class="description">
+            Hay 24 pequeños regalos esperándote.
+            Uno por cada día, todos hechos con amor.
+        </p>
+
+        <div class="countdown">
+            <span id="today">Preparando la magia...</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="calendar-section">
+            <h2>Tu calendario de adviento</h2>
+            <p class="instruction">
+                Abre una nueva ventanita cada día.
+                Cada sorpresa tiene algo que decirte.
+            </p>
+
+            <div class="calendar" id="calendar">
+                <!-- Las 24 puertas se generan desde JavaScript -->
+            </div>
+        </section>
+
+        <section class="love-note">
+            <span>💌</span>
+            <p>
+                No necesitas esperar un regalo para saber
+                lo mucho que te amo, pero quería regalarte
+                24 motivos para sonreír este diciembre.
+            </p>
+            <strong>Con amor, Alex.</strong>
+        </section>
+    </main>
+
+    <footer>
+        Hecho con mucho amor para Danahi ❤️
+        <p>Diciembre 2026 · Nuestro pequeño universo</p>
+    </footer>
+
+    <!-- Ventana de las sorpresas -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="close" id="closeModal" aria-label="Cerrar">×</button>
+            <span class="modal-icon" id="modalIcon">🎁</span>
+            <p class="modal-day" id="modalDay"></p>
+            <h2 id="modalTitle"></h2>
+            <p id="modalMessage"></p>
+            <div class="modal-footer">Con todo mi amor, Alex ❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
