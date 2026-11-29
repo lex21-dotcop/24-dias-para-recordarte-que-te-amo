@@ -43,11 +43,25 @@ Con todo mi amor,
 
 Alex ❤️`
     },
-    {
-        title: "Una de mis razones favoritas",
-        icon: "💕",
-        message: "Una de las cosas que más amo de ti es esa manera tan tuya de hacer que incluso los días normales se conviertan en días especiales."
-    },
+    
+{
+    title: "Mi casualidad favorita ❤️",
+    icon: "🦋",
+    message: `¿Sabes algo, Danahi?
+
+A veces pienso en lo curioso que fue encontrarnos. Entre tantas personas, tantos perfiles y tantos caminos, terminamos coincidiendo nosotros.
+
+Y lo más bonito es que no sabía cuánto podía significar alguien hasta que empezaste a formar parte de mis días.
+
+Me gusta tenerte en mis planes, contarte mis cosas, escuchar las tuyas y encontrar cualquier excusa para compartir un ratito contigo.
+
+No sé si fue destino, casualidad o un simple match... pero qué suerte la mía que hayas sido tú.
+
+Eres mi casualidad favorita. ❤️
+
+Alex`
+},
+
     {
         title: "Una sonrisa que amo",
         icon: "😊",
