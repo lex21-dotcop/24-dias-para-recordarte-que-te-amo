@@ -355,22 +355,42 @@ footer p {
 @media (max-width: 600px) {
     .hero {
         padding-top: 45px;
-            .calendar-section {
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .calendar-section {
         padding-left: 14px;
         padding-right: 14px;
     }
 
     .calendar {
+        grid-template-columns: repeat(3, 1fr);
         gap: 12px;
     }
 
     .door {
         min-height: 115px;
         padding: 10px 5px;
+        border-radius: 14px;
+    }
+
+    .door .number {
+        font-size: 25px;
+    }
+
+    .door .gift {
+        font-size: 23px;
     }
 
     .door .door-label {
         font-size: 10px;
+    }
+
+    .calendar-section h2 {
+        font-size: 25px;
     }
 
     .love-note {
@@ -384,33 +404,8 @@ footer p {
     }
 
     .modal-content {
-        max-height: calc(100vh - 30px);
-    }
-
-    .calendar {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
-    }
-
-    .door {
-        min-height: 105px;
-        border-radius: 14px;
-    }
-
-    .door .number {
-        font-size: 25px;
-    }
-
-    .door .gift {
-        font-size: 23px;
-    }
-
-    .calendar-section h2 {
-        font-size: 25px;
-    }
-
-    .modal-content {
         padding: 40px 23px;
+        max-height: calc(100vh - 30px);
     }
 }
 /* Permitir desplazamiento dentro de las sorpresas */
