@@ -238,6 +238,35 @@ function openSurprise(day) {
 
     document.getElementById("modalTitle").textContent = surprise.title;
     document.getElementById("modalMessage").textContent = surprise.message;
+    // Contenido especial para cada sorpresa
+const modalExtra = document.getElementById("modalExtra");
+modalExtra.innerHTML = "";
+
+if (day === 4) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+            <p>🎵 Nuestra canción, Danahi</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/ZLqq8aL1O5U"
+                title="Lo poco que yo quiero - Morat"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/watch?v=ZLqq8aL1O5U"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+        </div>
+    `;
+}
 
     modal.classList.add("show");
     document.body.style.overflow = "hidden";
