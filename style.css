@@ -158,16 +158,26 @@ h1, h2 {
 }
 
 .door.special {
-    background: linear-gradient(145deg, #fff5df, #f8dca9);
-    border-color: var(--gold);
+    background: linear-gradient(145deg, #fff9e9, #f5dfb3);
+    border: 1px solid #d5ad65;
     color: #a57934;
+    box-shadow: 0 8px 25px #d5ad6530;
+}
+
+.door.special:not(:disabled):hover {
+    box-shadow: 0 12px 30px #d5ad6555;
 }
 
 .door.final {
-    background: linear-gradient(145deg, #f8d6e4, #eeb3c9);
-    border-color: #d98da9;
+    background: linear-gradient(145deg, #fce1eb, #eeb3c9);
+    border: 1px solid #d98da9;
+    color: #a94f73;
+    box-shadow: 0 8px 25px #d66c9130;
 }
 
+.door.final:not(:disabled):hover {
+    box-shadow: 0 12px 30px #d66c9155;
+}
 .love-note {
     max-width: 600px;
     margin: 0 auto 70px;
