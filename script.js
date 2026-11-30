@@ -554,6 +554,82 @@ if (day === 12) {
             </div>
         </div>
     `;
+    if (day === 18) {
+    modalExtra.innerHTML = `
+        <div class="birthday-special">
+
+            <h2>🎂 ¡Felices 24, mi Danahi! ❤️</h2>
+
+            <p>
+                Hoy no solamente celebro tu cumpleaños.
+                Celebro que existas, que seas tú y que
+                la vida me haya permitido conocerte.
+            </p>
+
+            <div style="
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+                margin: 20px 0;
+            ">
+                <img src="dia18-1.jpg"
+                     alt="Danahi"
+                     style="width:100%; border-radius:15px;">
+
+                <img src="dia18-2.jpg"
+                     alt="Danahi con sus girasoles"
+                     style="width:100%; border-radius:15px;">
+
+                <img src="dia18-3.jpg"
+                     alt="Un recuerdo juntos"
+                     style="width:100%; border-radius:15px; grid-column: span 2;">
+            </div>
+
+            <h3>24 razones para celebrar tu vida 🌷</h3>
+
+            <p>
+                1. Tu sonrisa.<br>
+                2. Tu manera de reír.<br>
+                3. Tu mirada.<br>
+                4. Tu forma de ser.<br>
+                5. Tu ternura.<br>
+                6. Tu inteligencia.<br>
+                7. Tus sueños.<br>
+                8. Tu valentía.<br>
+                9. Tu esfuerzo.<br>
+                10. Tu corazón.<br>
+                11. Tu espontaneidad.<br>
+                12. Tus ocurrencias.<br>
+                13. Tu manera de hablar.<br>
+                14. Tu paciencia.<br>
+                15. Tu fortaleza.<br>
+                16. Tu dulzura.<br>
+                17. Tu autenticidad.<br>
+                18. Tus ganas de crecer.<br>
+                19. Tu compañía.<br>
+                20. Tus abrazos.<br>
+                21. Tus besos.<br>
+                22. Tu forma de querer.<br>
+                23. Todo lo que todavía quiero descubrir de ti.<br>
+                24. Simplemente, porque eres tú.
+            </p>
+
+            <p style="font-style: italic;">
+                Nunca olvides lo valiosa que eres,
+                mi niña bonita.
+            </p>
+
+            <h3>Feliz cumpleaños, mi amor. ❤️</h3>
+
+            <p>
+                Que tus 24 años estén llenos de sueños cumplidos,
+                aventuras y motivos para sonreír.
+            </p>
+
+            <p>Con muchísimo amor, Alex. ❤️</p>
+
+        </div>
+    `;
 }
     modal.classList.add("show");
     document.body.style.overflow = "hidden";
