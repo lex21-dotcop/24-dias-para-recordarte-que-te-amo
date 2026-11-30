@@ -409,11 +409,16 @@ footer p {
     }
 /* Desplazamiento de las ventanas de sorpresas */
 .modal {
-    overflow-y: auto;
+    position: fixed;
+    inset: 0;
+    display: none;
+    overflow-y: scroll;
     overflow-x: hidden;
     align-items: flex-start;
-    padding: 20px 12px;
+    justify-content: center;
+    padding: 20px 12px 40px;
     -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
 }
 
 .modal.show {
@@ -421,9 +426,11 @@ footer p {
 }
 
 .modal-content {
-    max-height: none;
+    position: relative;
+    width: 100%;
+    max-width: 500px;
     height: auto;
+    max-height: none;
     overflow: visible;
     margin: 0 auto 20px;
-    -webkit-overflow-scrolling: touch;
 }
