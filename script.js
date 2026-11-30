@@ -552,8 +552,8 @@ if (day === 12) {
                     Escuchar en YouTube ❤️
                 </a>
             </div>
-        </div>
     `;
+    }
     if (day === 18) {
     modalExtra.innerHTML = `
         <div class="birthday-special">
