@@ -627,6 +627,25 @@ if (day === 12) {
             </p>
 
             <p>Con muchísimo amor, Alex. ❤️</p>
+            <div class="music-player">
+    <p>🎵 Una canción para ti, Danahi</p>
+
+    <iframe
+        src="https://www.youtube-nocookie.com/embed/szeA9tvItJY"
+        title="Cuando Nadie Ve - Morat"
+        width="100%"
+        height="220"
+        style="border:0; border-radius:15px;"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+    <a href="https://www.youtube.com/watch?v=szeA9tvItJY"
+       target="_blank"
+       rel="noopener noreferrer">
+        Escuchar en YouTube ❤️
+    </a>
+</div>
 
         </div>
     `;
