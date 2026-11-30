@@ -18,7 +18,10 @@
 
 body {
     min-height: 100vh;
-    background: linear-gradient(180deg, #fff0f5, #fffaf7, #fce4ec);
+    background:
+        radial-gradient(circle at 10% 10%, #ffffff 0, transparent 25%),
+        radial-gradient(circle at 90% 35%, #fce0eb 0, transparent 30%),
+        linear-gradient(180deg, #fff0f5, #fffaf7 50%, #f9e0e9);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     overflow-x: hidden;
