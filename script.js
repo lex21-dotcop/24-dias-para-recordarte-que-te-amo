@@ -84,10 +84,23 @@ Alex ❤️`
 },
 
     {
-        title: "Nuestra canción",
-        icon: "🎵",
-        message: "Hay canciones que desde que te conocí tienen otro significado. Y hay melodías que siempre me van a recordar a nosotros."
-    },
+    title: "Nuestra canción ❤️",
+    icon: "🎵",
+    special: true,
+    message: `Danahi, ❤️
+
+Hay canciones que simplemente escuchamos y otras que terminan teniendo un significado especial porque nos recuerdan a alguien.
+
+Esta canción me recuerda a ti, a nosotros y a esa forma tan bonita en la que llegaste a mi vida.
+
+Quiero que cuando la escuches, aunque sea por unos minutos, sientas que estoy cerquita de ti.
+
+Porque entre tantas cosas que podría pedirle a la vida, una de las que más quiero es seguir compartiendo mi camino contigo.
+
+Te amo, mi niña. ❤️
+
+Alex`
+},
     {
         title: "Un recuerdo nuestro",
         icon: "📸",
