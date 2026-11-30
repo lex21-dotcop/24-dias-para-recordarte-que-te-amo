@@ -104,40 +104,130 @@ Te amo, mi niña. ❤️
 Alex`
 },
     {
-        title: "Un recuerdo nuestro",
-        icon: "📸",
-        message: "De todos los momentos que hemos compartido, hay algo que siempre quiero conservar: la felicidad de haberlos vivido contigo."
-    },
+    title: "El día que por fin te vi",
+    icon: "📸",
+    message: `Danahi:
+
+Antes de conocerte en persona, ya habíamos empezado a conocernos a través de una pantalla.
+
+Pero llegó ese momento en el que dejaste de ser solamente un nombre, una conversación y una notificación para convertirte en alguien que tenía frente a mí.
+
+Todavía me parece bonito pensar que todo comenzó con un simple match y terminó llevándome hasta ti.
+
+Quizás aquel primer encuentro parecía un momento cualquiera, pero hoy sé que fue el comienzo de algo que significaría muchísimo para mí.
+
+Si pudiera volver a ese día, volvería a acercarme a ti sin pensarlo.
+
+Porque volvería a elegir conocerte.
+
+Alex ❤️`
+},
     {
-        title: "Una promesa",
-        icon: "🤞",
-        message: "Te prometo seguir eligiéndote, escucharte, respetarte y construir contigo algo bonito, incluso cuando los días no sean fáciles."
-    },
+    title: "Una promesa que sí quiero cumplir",
+    icon: "🤍",
+    message: `Danahi:
+
+No voy a prometerte que todo será perfecto, porque sé que habrá días difíciles y momentos en los que no pensemos igual.
+
+Pero sí quiero prometerte algo: voy a intentar escucharte incluso cuando no sepa qué decir, hablar contigo cuando algo nos duela y cuidar lo que estamos construyendo.
+
+Quiero que nunca sientas que tienes que enfrentar sola las cosas que podamos resolver juntos.
+
+No quiero ser alguien que solamente te prometa un futuro bonito; quiero ser alguien que trabaje contigo para construirlo.
+
+Y, sobre todo, quiero seguir eligiéndote, incluso en esos días en los que amar también signifique tener paciencia.
+
+Alex ❤️`
+},
     {
-        title: "Buenos días, mi amor",
-        icon: "🌷",
-        message: "Ojalá hoy encuentres muchos motivos para sonreír. Y si alguno te falta, recuerda que tienes a alguien que te ama muchísimo."
-    },
+    title: "Quisiera despertar contigo",
+    icon: "☀️",
+    message: `Mi Danahi:
+
+Hay mañanas en las que me gustaría que lo primero que viera al despertar fueras tú.
+
+Prepararte algo rico, darte un beso con sueño y preguntarte cómo descansaste. Quizás quedarnos unos minutos más abrazados, sin preocuparnos por nada.
+
+No sé cómo serán todas nuestras mañanas en el futuro, pero sí sé que me hace ilusión imaginarte en ellas.
+
+Quiero compartir contigo los días especiales, pero también esos días comunes que, cuando estamos juntos, se vuelven especiales.
+
+Porque no necesito que cada día sea extraordinario. Me basta con tenerte cerca.
+
+Alex ❤️`
+},
     {
-        title: "Un pequeño universo",
-        icon: "🌌",
-        message: "Entre tantas personas, tantos lugares y tantos caminos, qué bonito que nuestras historias hayan terminado encontrándose."
-    },
+    title: "Mi pequeño universo",
+    icon: "🌻",
+    message: `Danahi:
+
+A veces pienso en todas las pequeñas cosas que me hacen pensar en ti.
+
+Una canción de Morat, un girasol, una Coca-Cola, una sonrisa o cualquier detalle bonito que quisiera compartir contigo.
+
+Sin darte cuenta, has ido dejando pedacitos de ti en muchas partes de mis días.
+
+Y me encanta que ahora existan tantas cosas que me recuerden a ti, porque hasta lo más sencillo puede sacarme una sonrisa cuando tiene algo que ver contigo.
+
+No sé si te lo digo lo suficiente, pero me encanta tenerte en mi mundo.
+
+Alex ❤️`
+},
     {
-        title: "Lo que admiro de ti",
-        icon: "✨",
-        message: "Admiro tu esfuerzo, tus ganas de salir adelante y esa mujer que eres. Nunca dudes de todo lo que puedes conseguir."
-    },
+    title: "Lo que veo en ti",
+    icon: "✨",
+    message: `Mi Danahi:
+
+Admiro mucho más de ti de lo que quizás imaginas.
+
+Admiro tu manera de salir adelante, tus ganas de cumplir tus metas y esa capacidad que tienes de seguir construyendo tu camino.
+
+Me gusta verte crecer, verte conseguir lo que te propones y saber que tengo la oportunidad de acompañarte en una parte de tu vida.
+
+Nunca quiero que dejes de perseguir tus sueños por estar conmigo. Al contrario, quiero ser quien te anime, te apoye y celebre cada logro como si también fuera mío.
+
+Estoy orgulloso de ti, mi amor. Y espero que nunca olvides lo valiosa que eres.
+
+Alex ❤️`
+},
     {
-        title: "Gracias por existir",
-        icon: "🫶",
-        message: "Gracias por compartir tus días conmigo, por tus detalles, por tus palabras y por permitirme formar parte de tu vida."
-    },
+    title: "Gracias por llegar a mi vida",
+    icon: "💗",
+    message: `Mi Danahi:
+
+Gracias por llegar a mi vida de esa manera tan inesperada.
+
+Gracias por cada conversación, cada risa, cada abrazo, cada beso y hasta por esas pequeñas ocurrencias que terminan convirtiéndose en recuerdos que guardo con cariño.
+
+Gracias por permitirme conocerte, por compartir conmigo tus días y por dejarme formar parte de tu historia.
+
+No sé qué hice para coincidir contigo entre tantas personas, pero me alegra muchísimo que aquel match nos haya traído hasta aquí.
+
+Si hay algo que quiero que sepas hoy, es que tu presencia hace más bonita mi vida.
+
+Gracias por ser tú.
+
+Alex ❤️`
+},
     {
-        title: "Nuestro futuro",
-        icon: "🏡",
-        message: "Quiero vivir contigo muchos domingos tranquilos, viajes improvisados, risas, proyectos, abrazos y todos esos pequeños momentos que hacen una vida."
-    },
+    title: "Todo lo que sueño contigo",
+    icon: "🏡",
+    message: `Mi Danahi:
+
+Cuando pienso en el futuro, hay muchas cosas que me gustaría conseguir, lugares que quisiera conocer y sueños que quisiera cumplir.
+
+Pero entre todos esos planes, hay algo que me hace especial ilusión: compartirlos contigo.
+
+Me imagino construyendo una vida a nuestro ritmo, apoyándonos en nuestros estudios, en nuestros trabajos y en cada meta que tengamos.
+
+Quiero celebrar tus logros, contarte los míos, hacer planes, equivocarnos, aprender y volver a intentarlo.
+
+No sé exactamente qué nos espera, pero sí sé que me gustaría descubrirlo de tu mano.
+
+No quiero solamente imaginar un futuro contigo. Quiero construirlo contigo, día a día.
+
+Alex ❤️`
+},
     {
         title: "Cinco meses eligiéndote",
         icon: "💍",
@@ -145,30 +235,98 @@ Alex`
         message: "Hoy cumplimos cinco meses juntos, Danahi.\n\nCinco meses desde que comenzamos a construir este nosotros. Desde aquel match, aquel primer mensaje y todos los momentos que nos trajeron hasta aquí.\n\nNo quiero contar solamente los días que llevamos juntos. Quiero pensar en todos los que todavía nos esperan.\n\nGracias por ser mi compañera, mi alegría y una parte tan bonita de mi vida.\n\nTe volvería a elegir. Hoy, mañana y en todos los diciembres que nos queden por vivir.\n\nFelices cinco meses, mi amor. ❤️"
     },
     {
-        title: "Un abrazo a distancia",
-        icon: "🤗",
-        message: "Si hoy pudiera aparecer mágicamente en algún lugar, sería a tu lado. Te daría uno de esos abrazos en los que no hace falta decir absolutamente nada."
-    },
+    title: "Si pudiera abrazarte ahora",
+    icon: "🫂",
+    message: `Mi Danahi:
+
+Si pudiera pedir algo en este momento, sería tenerte cerquita.
+
+Abrazarte sin apuro, rodearte con mis brazos y quedarme así un ratito, como si el mundo pudiera esperar.
+
+A veces un abrazo dice mucho más que cualquier mensaje. Por eso quiero que sepas que, cuando te abrazo, también quiero transmitirte tranquilidad, cariño y esa sensación de que conmigo puedes ser tú misma.
+
+Ojalá nunca te falten mis abrazos cuando los necesites.
+
+Y cuando no pueda estar ahí, recuerda que hay alguien que piensa en ti y que siempre encuentra un motivo para extrañarte.
+
+Alex ❤️`
+},
     {
-        title: "Mi lugar favorito",
-        icon: "❤️",
-        message: "No importa tanto el lugar al que vayamos, sino poder compartirlo contigo. Contigo hasta lo cotidiano tiene algo especial."
-    },
+    title: "Mi lugar favorito eres tú",
+    icon: "🏡",
+    message: `Mi Danahi:
+
+He descubierto que mi lugar favorito no siempre tiene una dirección.
+
+A veces es una conversación contigo, otras veces es caminar a tu lado, compartir algo rico o simplemente mirarte mientras me cuentas cualquier cosa.
+
+No importa demasiado dónde estemos; hay algo en tu compañía que hace que todo se sienta diferente.
+
+Quiero conocer muchos lugares contigo, tomar fotografías, vivir aventuras y guardar recuerdos.
+
+Pero, si tengo que elegir dónde quisiera estar, muchas veces la respuesta será sencilla: donde estés tú.
+
+Porque mi lugar favorito no es un sitio. Es compartir la vida contigo.
+
+Alex ❤️`
+},
     {
-        title: "Un deseo para ti",
-        icon: "⭐",
-        message: "Deseo que nunca te falten motivos para luchar por tus sueños, personas que te valoren y momentos que te hagan sentir orgullosa de ti misma."
-    },
+    title: "Lo que deseo para ti",
+    icon: "🌟",
+    message: `Mi Danahi:
+
+Hoy quiero desearte muchas cosas bonitas.
+
+Que nunca te falten motivos para sonreír, que tus esfuerzos den frutos, que tengas fuerzas para superar los días complicados y que nunca dudes de todo lo que eres capaz de conseguir.
+
+Deseo que cumplas cada uno de tus sueños, incluso esos que todavía no me has contado.
+
+Quiero verte feliz, segura de ti misma y orgullosa de la mujer en la que te estás convirtiendo.
+
+Y si la vida me permite acompañarte en ese camino, quiero estar ahí para aplaudir tus victorias, sostener tu mano en los días difíciles y recordarte lo maravillosa que eres.
+
+Te deseo un mundo bonito, mi amor. Y ojalá pueda compartir muchos capítulos de él contigo.
+
+Alex ❤️`
+},
     {
-        title: "Una cita pendiente",
-        icon: "🍓",
-        message: "Te debo una cita llena de risas, comida rica, fotografías y muchos besos. Y pienso cobrarla con intereses."
-    },
+    title: "Todavía tenemos tantas citas",
+    icon: "🎟️",
+    message: `Mi Danahi:
+
+Quiero invitarte a muchas citas más.
+
+A comer algo rico, a caminar sin rumbo, a conocer lugares nuevos, a ver una película, a compartir un postre y a reírnos por cualquier tontería.
+
+También quiero esas citas sencillas que no necesitan mucho dinero ni grandes planes: una tarde juntos, una charla larga o simplemente estar cerquita.
+
+Y quiero que nunca dejemos de tener ganas de conquistarnos, de sorprendernos y de buscar momentos para nosotros.
+
+Nuestra primera cita no tiene que ser la más bonita de todas. Me gustaría que cada nueva cita nos diera una razón más para sonreír.
+
+Todavía nos quedan muchísimas historias por vivir.
+
+Alex ❤️`
+},
     {
-        title: "Mañana es tu día",
-        icon: "🎁",
-        message: "Mañana celebramos algo maravilloso: tu llegada al mundo. Quiero que sepas que estoy muy feliz de poder compartir esta etapa de tu vida contigo."
-    },
+    title: "Mañana celebramos tu vida",
+    icon: "🎂",
+    message: `Mi Danahi:
+
+Mañana es un día muy especial porque el mundo celebra que existes.
+
+Y yo no quería dejar pasar este momento sin decirte cuánto me alegra que hayas llegado a mi vida.
+
+Espero que mañana sonrías muchísimo, que recibas abrazos sinceros, que te sientas querida y que recuerdes lo increíble que eres.
+
+Quiero que este nuevo año de vida te traiga oportunidades, aprendizajes, sueños cumplidos y muchísima felicidad.
+
+Ojalá pueda seguir acompañándote en muchos cumpleaños más, viendo cómo creces, cómo alcanzas tus metas y cómo te conviertes cada día en esa mujer que tanto admiro.
+
+Mañana es tu día, mi amor. Y para mí, siempre será bonito celebrar que estás aquí.
+
+Alex ❤️`
+},
     {
         title: "Feliz cumpleaños, Danahi",
         icon: "🎂",
@@ -176,30 +334,100 @@ Alex`
         message: "¡FELICES 24 AÑOS, MI AMOR! ❤️\n\nHoy nació una persona que, sin saberlo, algún día iba a cambiar también la vida de alguien más.\n\nMe siento afortunado de conocerte, de admirarte y de acompañarte en esta etapa tan bonita.\n\nDeseo que este nuevo año esté lleno de oportunidades, sueños cumplidos, salud, tranquilidad y muchísima felicidad.\n\nNunca dejes de ser esa mujer increíble que eres.\n\nY ojalá me permitas acompañarte en muchos cumpleaños más.\n\nTe amo, Danahi. Feliz cumpleaños. 🎂"
     },
     {
-        title: "24 razones para sonreír",
-        icon: "🌻",
-        message: "Hoy quiero recordarte que mereces cosas bonitas, oportunidades increíbles, abrazos sinceros y una vida llena de momentos felices. Nunca olvides lo especial que eres."
-    },
+    title: "Una de mis razones para sonreír",
+    icon: "😊",
+    message: `Mi Danahi:
+
+¿Sabes algo? Muchas veces me descubro sonriendo por cosas que tienen que ver contigo.
+
+A veces recuerdo alguna conversación, una ocurrencia tuya, tu forma de reír o simplemente algo bonito que vivimos juntos.
+
+Y ahí estás, apareciendo en mis pensamientos incluso cuando estoy ocupado haciendo cualquier otra cosa.
+
+No necesitas hacer algo extraordinario para alegrarme el día. A veces basta con un mensaje tuyo o con saber que estás bien.
+
+Quizás nunca te des cuenta de cuántas veces consigues sacarme una sonrisa sin siquiera intentarlo.
+
+Pero hoy quiero que lo sepas: eres una de mis alegrías favoritas.
+
+Alex ❤️`
+},
     {
-        title: "Un sueño contigo",
-        icon: "🌙",
-        message: "Sueño con conocer lugares contigo, descubrir cosas nuevas, construir proyectos y mirar atrás algún día pensando: qué bonito fue no rendirnos."
-    },
+    title: "Un sueño que quiero vivir",
+    icon: "🌙",
+    message: `Mi Danahi:
+
+Hay sueños que uno guarda en silencio porque todavía no sabe cuándo podrán hacerse realidad.
+
+Yo tengo varios, y muchos de ellos tienen algo en común: me gustaría vivirlos contigo.
+
+Quiero que algún día miremos hacia atrás y recordemos todo lo que nos costó llegar hasta donde estamos.
+
+Quiero que tengamos nuestras propias historias, nuestras pequeñas tradiciones, nuestros lugares favoritos y miles de anécdotas que solo nosotros entendamos.
+
+No sueño con una vida perfecta. Sueño con una vida en la que podamos apoyarnos, crecer juntos y seguir encontrando motivos para elegirnos.
+
+Y si algún día cumplimos todo eso, espero que todavía nos miremos con la misma ilusión de ahora.
+
+Alex ❤️`
+},
     {
-        title: "Mi equipo favorito",
-        icon: "🤝",
-        message: "No quiero que seamos perfectos. Quiero que seamos un equipo, que aprendamos, que conversemos y que siempre encontremos razones para cuidarnos."
-    },
+    title: "Siempre en el mismo equipo",
+    icon: "🤝",
+    message: `Mi Danahi:
+
+Quiero que sepas que no te veo como alguien con quien competir, sino como alguien con quien quiero construir.
+
+Quiero celebrar tus victorias sin sentir que opacan las mías, apoyarte cuando tengas dudas y recordar que tus sueños también merecen espacio.
+
+No siempre vamos a pensar igual, y está bien. Lo importante será aprender a escucharnos, respetarnos y encontrar juntos la manera de seguir adelante.
+
+Quiero que seamos compañeros, que podamos contarnos las cosas sin miedo y que nunca olvidemos que estamos del mismo lado.
+
+No se trata de ganar discusiones, mi amor. Se trata de cuidar lo nuestro.
+
+Tú y yo, aprendiendo a ser un buen equipo.
+
+Alex ❤️`
+},
     {
-        title: "Un pequeño secreto",
-        icon: "💗",
-        message: "Si alguien me preguntara qué regalo inesperado me dio la vida este año, probablemente empezaría a contarle nuestra historia."
-    },
+    title: "Un secreto que quiero contarte",
+    icon: "🤫",
+    message: `Mi Danahi:
+
+Te voy a contar un secreto, aunque quizás ya lo sospeches.
+
+A veces me quedo pensando en lo bonito que es tenerte en mi vida y me cuesta creer que una coincidencia tan pequeña haya terminado significando tanto para mí.
+
+Me gusta presumirte, hablar de ti, guardar tus detalles y encontrar cualquier excusa para hacerte saber cuánto te quiero.
+
+Y hay algo más: todavía me pongo feliz cuando sé que voy a verte, todavía me emociono con tus mensajes y todavía tengo muchas ganas de seguir enamorándote.
+
+Ese es mi secreto: después de todo este tiempo, sigo sintiendo esa ilusión de cuando todo comenzaba.
+
+Y espero que nunca se me quite.
+
+Alex ❤️`
+},
     {
-        title: "Antes de Navidad",
-        icon: "🎄",
-        message: "Mañana llega la última sorpresa. Pero quiero que sepas que mi cariño por ti no termina cuando se acabe este calendario. Apenas estamos escribiendo nuestra historia."
-    },
+    title: "Mi deseo antes de Navidad",
+    icon: "🎄",
+    message: `Mi Danahi:
+
+Ya casi llega Navidad, y mientras todos piensan en regalos, luces y celebraciones, yo pienso en lo afortunado que soy por tenerte.
+
+Este año me regaló muchas cosas, pero una de las más bonitas fue encontrarte.
+
+No necesito que todo sea perfecto para sentirme feliz. Me basta con compartir momentos contigo, seguir conociéndote y crear recuerdos que algún día podamos recordar con una sonrisa.
+
+Mi deseo antes de Navidad es que nunca nos falten motivos para abrazarnos, paciencia para comprendernos y ganas de seguir construyendo algo bonito.
+
+Y ojalá esta sea una de muchas Navidades en las que podamos decir: qué bonito fue compartir otro año juntos.
+
+Te quiero, mi Danahi.
+
+Alex ❤️`
+},
     {
         title: "Nuestro regalo de Navidad",
         icon: "🎄",
