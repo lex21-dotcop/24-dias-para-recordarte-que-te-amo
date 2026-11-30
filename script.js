@@ -6,6 +6,8 @@
 // ==========================================
 
 const TIME_ZONE = "America/La_Paz";
+// MODO DE PRUEBA
+const TEST_MODE = true;
 
 // Fecha actual según Bolivia
 function getBoliviaDate() {
@@ -282,7 +284,7 @@ function createCalendar() {
         const day = index + 1;
         const date = `2026-12-${String(day).padStart(2, "0")}`;
 
-        const unlocked = current >= date;
+        const unlocked = TEST_MODE || current >= date;
 
         const button = document.createElement("button");
         button.className = "door";
