@@ -650,6 +650,92 @@ if (day === 12) {
         </div>
     `;
 }
+    
+if (day === 24) {
+    modalExtra.innerHTML = `
+        <div class="birthday-special">
+
+            <h2>🎄 Para ti, mi Danahi ❤️</h2>
+
+            <p>
+                Y llegamos al último día de este pequeño calendario.
+                Pero antes de despedirnos de diciembre,
+                quiero recordarte algo...
+            </p>
+
+            <img
+                src="dia24.jpg"
+                alt="Nuestra primera fotografía juntos"
+                style="
+                    width: 100%;
+                    max-width: 380px;
+                    display: block;
+                    margin: 22px auto;
+                    border-radius: 18px;
+                    box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+                "
+            >
+
+            <p style="font-style: italic;">
+                Esta fue nuestra primera foto.
+                Quizás en ese momento no imaginábamos
+                todo lo que vendría después.
+            </p>
+
+            <h3>Mi última sorpresa para ti 💌</h3>
+
+            <p>
+                Mi amor:
+            </p>
+
+            <p>
+                Durante estos 24 días intenté regalarte un pedacito
+                de todo lo que siento por ti. Te dejé recuerdos,
+                canciones, palabras y pequeñas promesas.
+            </p>
+
+            <p>
+                Y si algo quiero que te lleves de todo esto,
+                es que no necesito que cada día sea perfecto
+                para seguir eligiéndote. Quiero estar contigo
+                en los días bonitos, en los difíciles,
+                en los planes que salgan bien y en los que
+                tengamos que volver a intentar.
+            </p>
+
+            <p>
+                Quiero seguir creando fotografías contigo,
+                acumulando historias, conociendo lugares,
+                cumpliendo sueños y descubriendo todas esas
+                pequeñas cosas que todavía nos esperan.
+            </p>
+
+            <p>
+                Gracias por llegar a mi vida y hacer que
+                tantas cosas tengan un significado diferente.
+                Ojalá esta sea solamente una de las muchas
+                Navidades que podamos compartir.
+            </p>
+
+            <h2>Te elijo hoy, mañana y en todos los días que vienen. ❤️</h2>
+
+            <p>
+                Feliz Navidad, mi Danahi.
+            </p>
+
+            <p style="font-weight: bold;">
+                Con todo mi amor,<br>
+                Alex ❤️
+            </p>
+
+            <p style="font-size: 28px; margin-top: 25px;">
+                🎄✨❤️
+            </p>
+
+        </div>
+    `;
+}
+
     modal.classList.add("show");
     document.body.style.overflow = "hidden";
 }
