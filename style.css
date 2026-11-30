@@ -327,3 +327,15 @@ footer p {
         padding: 40px 23px;
     }
 }
+/* Permitir desplazamiento dentro de las sorpresas */
+.modal {
+    overflow-y: auto;
+    align-items: flex-start;
+    padding: 20px 0;
+}
+
+.modal-content {
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
