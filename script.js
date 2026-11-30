@@ -497,7 +497,64 @@ if (day === 4) {
         </div>
     `;
 }
+if (day === 12) {
+    modalExtra.innerHTML = `
+        <div class="anniversary-special">
+            <h2>🌷 Cinco meses de nosotros 🌷</h2>
 
+            <p>
+                Cinco meses desde que aquella casualidad
+                comenzó a convertirse en mi historia favorita.
+            </p>
+
+            <div style="
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+                margin: 20px 0;
+            ">
+                <img src="dia12-1.jpg"
+                     alt="Un recuerdo juntos"
+                     style="width:100%; border-radius:15px;">
+
+                <img src="dia12-2.jpg"
+                     alt="Otro recuerdo juntos"
+                     style="width:100%; border-radius:15px;">
+
+                <img src="dia12-3.jpg"
+                     alt="Un momento especial"
+                     style="width:100%; border-radius:15px; grid-column: span 2;">
+            </div>
+
+            <p style="font-style: italic;">
+                Y si pudiera volver al principio,
+                volvería a elegir aquel match que me llevó hasta ti.
+            </p>
+
+            <p>Felices cinco meses, mi Danahi. ❤️</p>
+
+            <div class="music-player">
+                <p>🎵 Nuestra canción para estos cinco meses</p>
+
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/o1LulB1uFOA"
+                    title="Mi Vida Entera - Morat"
+                    width="100%"
+                    height="220"
+                    style="border:0; border-radius:15px;"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+
+                <a href="https://www.youtube.com/watch?v=o1LulB1uFOA"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Escuchar en YouTube ❤️
+                </a>
+            </div>
+        </div>
+    `;
+}
     modal.classList.add("show");
     document.body.style.overflow = "hidden";
 }
