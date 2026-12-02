@@ -477,7 +477,7 @@ modalExtra.innerHTML = "";
         <div class="music-player">
 
             <img
-                src="dia3.jpg"
+                src="dia3.jpeg"
                 alt="Un recuerdo de Danahi"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -546,7 +546,7 @@ if (day === 5) {
         <div class="music-player">
 
             <img
-                src="dia5.jpg"
+                src="dia5.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -592,7 +592,7 @@ if (day === 6) {
         <div class="music-player">
 
             <img
-                src="dia6.jpg"
+                src="dia6.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -637,7 +637,7 @@ if (day === 7) {
         <div class="music-player">
 
             <img
-                src="dia7.jpg"
+                src="dia7.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -684,7 +684,7 @@ if (day === 8) {
         <div class="music-player">
 
             <img
-                src="dia8.jpg"
+                src="dia8.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -731,7 +731,7 @@ if (day === 9) {
         <div class="music-player">
 
             <img
-                src="dia9.jpg"
+                src="dia9.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -778,7 +778,7 @@ if (day === 10) {
         <div class="music-player">
 
             <img
-                src="dia10.jpg"
+                src="dia10.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -826,7 +826,7 @@ if (day === 11) {
         <div class="music-player">
 
             <img
-                src="dia11.jpg"
+                src="dia11.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -932,7 +932,7 @@ if (day === 13) {
         <div class="music-player">
 
             <img
-                src="dia13.jpg"
+                src="dia13.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -979,7 +979,7 @@ if (day === 14) {
         <div class="music-player">
 
             <img
-                src="dia14.jpg"
+                src="dia14.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1027,7 +1027,7 @@ if (day === 15) {
         <div class="music-player">
 
             <img
-                src="dia15.jpg"
+                src="dia15.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1076,7 +1076,7 @@ if (day === 16) {
         <div class="music-player">
 
             <img
-                src="dia16.jpg"
+                src="dia16.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1126,7 +1126,7 @@ if (day === 17) {
         <div class="music-player">
 
             <img
-                src="dia17.jpg"
+                src="dia17.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1273,7 +1273,7 @@ if (day === 19) {
         <div class="music-player">
 
             <img
-                src="dia19.jpg"
+                src="dia19.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1323,7 +1323,7 @@ if (day === 20) {
         <div class="music-player">
 
             <img
-                src="dia20.jpg"
+                src="dia20.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1372,7 +1372,7 @@ if (day === 21) {
         <div class="music-player">
 
             <img
-                src="dia21.jpg"
+                src="dia21.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1421,7 +1421,7 @@ if (day === 22) {
         <div class="music-player">
 
             <img
-                src="dia22.jpg"
+                src="dia22.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
@@ -1468,7 +1468,7 @@ if (day === 23) {
         <div class="music-player">
 
             <img
-                src="dia23.jpg"
+                src="dia23.jpeg"
                 alt="Un recuerdo de nosotros"
                 style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
             >
