@@ -7,7 +7,8 @@
 
 const TIME_ZONE = "America/La_Paz";
 // MODO DE PRUEBA
-const TEST_MODE = false;
+// MODO DE PRUEBA
+const TEST_MODE = true;
 
 // Fecha actual según Bolivia
 function getBoliviaDate() {
