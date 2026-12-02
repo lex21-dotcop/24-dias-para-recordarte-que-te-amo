@@ -539,6 +539,335 @@ if (day === 4) {
         </div>
     `;
 }
+    
+if (day === 5) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia5.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Esta también es una de esas fotografías que guardaría
+                mil veces en mis favoritas. ❤️
+                Porque no solamente veo una imagen de nosotros,
+                veo un recuerdo que me hace pensar en lo afortunado
+                que soy de compartir tantos momentos contigo.
+                Me gusta mirar atrás y descubrir que, entre tantas
+                cosas de la vida, tengo la suerte de tenerte a ti.
+                Ojalá nos queden muchísimas fotografías más por guardar,
+                mi Danahi.
+            </p>
+
+            <p>🎵 Esta canción me hace pensar en ti ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/yTwzhCKMA7k"
+                title="Con las ganas - Zahara"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/watch?v=yTwzhCKMA7k"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 6) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia6.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Esta fotografía me recuerda que lo nuestro es algo
+                que quiero cuidar y defender todos los días. ❤️
+                No necesito que todo el mundo entienda lo que siento
+                por ti, porque soy yo quien tiene la suerte de vivirlo.
+                Si algo tengo claro, es que quiero seguir eligiéndote,
+                caminar a tu lado y construir algo bonito contigo.
+                Que hablen lo que quieran, mi amor;
+                yo sé lo que significas para mí.
+            </p>
+
+            <p>🎵 Una canción para nosotros ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/6geljA2OZSY"
+                title="Que Se Mueran - Romeo Santos"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/watch?v=6geljA2OZSY"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 7) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia7.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                A veces pienso en lo curioso que fue encontrarte.
+                Entre tantas personas, tantos días y tantas casualidades,
+                terminaste convirtiéndote en alguien tan importante
+                para mí. ❤️
+                Esta fotografía guarda un pedacito de esa magia
+                que siento cuando estoy contigo.
+                No sé cómo explicarlo, pero desde que llegaste
+                hay cosas que simplemente se sienten diferentes.
+                Y si pudiera volver a vivir todos esos momentos,
+                volvería a elegir encontrarte, mi Danahi.
+            </p>
+
+            <p>🎵 Porque contigo hay algo mágico ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/_oELcBpH1gg"
+                title="Algo Mágico - Rauw Alejandro"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/watch?v=_oELcBpH1gg"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 8) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia8.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                ¿Sabes qué es lo que más me gusta de esta fotografía?
+                Que en ella estás tú, y eso ya es suficiente para que
+                sea especial para mí. ❤️
+                Me encanta tu forma de ser, tus gestos, tu sonrisa
+                y hasta esas pequeñas cosas que quizás tú no notas,
+                pero que yo adoro.
+                No sé si alguna vez lograré explicarte lo encantadora
+                que eres para mí, pero quiero pasar muchísimo tiempo
+                demostrándotelo.
+                Me tienes enamorado, mi Danahi.
+            </p>
+
+            <p>🎵 Una canción para mi chica encantadora ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Encantadora Remix - Yandel"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Yandel+Encantadora+Remix+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 9) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia9.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                No voy a mentirte, mi amor: a veces me descubro
+                pensando en ti sin siquiera darme cuenta. ❤️
+                En lo que estarás haciendo, en cómo estará tu día,
+                en cuándo volveré a verte o en qué ocurrencia
+                tendremos la próxima vez.
+                Me encanta tenerte presente incluso cuando no estás
+                conmigo. Esta fotografía es otro de esos recuerdos
+                que miro y que me hacen extrañarte un poquito más.
+                Creo que ya te diste cuenta de lo mucho que me encantas,
+                mi Danahi.
+            </p>
+
+            <p>🎵 Una canción que me recuerda cuánto me encantas ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Obsesionado - Farruko"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Farruko+Obsesionado+video+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 10) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia10.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Si supieras todas las veces que miro una fotografía
+                nuestra y sonrío sin darme cuenta... ❤️
+                Si supieras cuánto me gusta recordar cada salida,
+                cada abrazo, cada beso y cada instante a tu lado.
+                Quizás no siempre encuentro las palabras exactas
+                para explicarte lo importante que eres para mí,
+                pero quiero que nunca dudes de algo:
+                me haces muy feliz y me encanta compartir mi vida contigo.
+                Ojalá pudiera mostrarte por un instante todo lo bonito
+                que siento cuando pienso en nosotros.
+                Te quiero muchísimo, mi Danahi.
+            </p>
+
+            <p>🎵 Hay tantas cosas que quisiera que supieras ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Si Supieras - Wisin y Yandel ft. Daddy Yankee"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Wisin+Yandel+Daddy+Yankee+Si+Supieras"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 11) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia11.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Parece que fue hace poquito cuando comenzamos
+                a compartir nuestros primeros momentos, y mira
+                todo lo bonito que hemos ido construyendo. ❤️
+                A veces quisiera regresar a algunos de esos días,
+                no para cambiar nada, sino para volver a sentir
+                la emoción de tenerte cerquita, de descubrirte
+                y de enamorarme un poquito más de ti.
+                Qué bonito es mirar esta fotografía y saber
+                que ahora tenemos tantos recuerdos que son nuestros.
+                Y qué bonito sería seguir creando muchos más contigo.
+                Te elegiría una y mil veces, mi Danahi.
+            </p>
+
+            <p>🎵 Para recordar lo bonito que comenzó todo ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Hace Mucho Tiempo - Arcángel"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Arcangel+Hace+Mucho+Tiempo+video+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
 if (day === 12) {
     modalExtra.innerHTML = `
         <div class="anniversary-special">
@@ -596,6 +925,251 @@ if (day === 12) {
             </div>
     `;
     }
+    
+if (day === 13) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia13.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                No sé si existe una manera perfecta de encontrar
+                a la persona correcta, pero sí sé que desde que
+                llegaste a mi vida muchas cosas comenzaron a tener
+                un sentido diferente. ❤️
+                Me gusta lo que somos, lo que compartimos y hasta
+                esas pequeñas locuras que solamente nosotros entendemos.
+                No necesito que seamos perfectos, solamente quiero
+                que sigamos aprendiendo, creciendo y eligiéndonos.
+                Porque si algo tengo claro, es que quiero seguir
+                construyendo esta historia contigo, mi Danahi.
+            </p>
+
+            <p>🎵 Porque contigo todo se siente más bonito ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="La Correcta - Morat"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Morat+La+Correcta+video+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 14) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia14.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Creo que nunca voy a cansarme de tenerte cerca,
+                de buscar tu mano, de abrazarte un poquito más
+                y de encontrar cualquier excusa para darte un beso. ❤️
+                Hay algo en ti que me encanta de una manera
+                que no sé explicar. Me haces falta cuando no estás
+                y me haces feliz con cosas tan sencillas como
+                una mirada o una sonrisa.
+                Esta fotografía es otro pedacito de todo eso
+                que siento por ti.
+                Y si de algo quiero tener siempre una buena dosis,
+                es de tus abrazos, mi Danahi.
+            </p>
+
+            <p>🎵 Una dosis de amor para ti ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Sobredosis - Romeo Santos ft. Ozuna"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Romeo+Santos+Ozuna+Sobredosis+video+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 15) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia15.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Me gusta pensar que esta historia es de los dos.
+                Que cada recuerdo que guardamos, cada abrazo,
+                cada risa y cada pequeño momento forma parte
+                de algo que estamos construyendo juntos. ❤️
+                No quiero que lo nuestro sea solamente bonito
+                en las fotografías; quiero que también lo sea
+                en los días difíciles, en las conversaciones
+                largas y en todos esos planes que todavía
+                nos quedan por cumplir.
+                Porque no se trata de tener una historia perfecta,
+                sino de tener una historia nuestra.
+                Y yo quiero seguir escribiéndola contigo, Danahi.
+            </p>
+
+            <p>🎵 Porque esta historia es de dos ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Amor de Dos - Karol G y Nicky Jam"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Karol+G+Nicky+Jam+Amor+de+Dos"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 16) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia16.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                A veces siento que decirte "te amo" se queda
+                pequeño para explicar todo lo que significas
+                para mí. ❤️
+                Te amo en los días bonitos y también en esos
+                en los que las cosas no salen como esperamos.
+                Te amo cuando estamos juntos, cuando te extraño
+                y cuando simplemente me descubro sonriendo
+                al recordar algo que vivimos.
+                Quiero que nunca te falten motivos para sentirte
+                querida, valorada y acompañada.
+                Y quiero seguir demostrándote, con palabras
+                y sobre todo con hechos, cuánto te amo,
+                mi Danahi.
+            </p>
+
+            <p>🎵 Tres palabras que siempre quiero decirte: te amo ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Te Amo - Piso 21 y Paulo Londra"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Piso+21+Paulo+Londra+Te+Amo"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 17) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia17.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Nunca imaginé que aquel match terminaría
+                convirtiéndose en una de las partes más bonitas
+                de mi vida. ❤️
+                No imaginé que un mensaje pudiera llevarme
+                a tantas sonrisas, tantos abrazos y tantos
+                recuerdos que hoy guardo con muchísimo cariño.
+                Si alguien me hubiera contado todo lo que
+                viviríamos, quizás no lo habría creído.
+                Pero aquí estamos, creando nuestra propia historia,
+                y si pudiera volver al principio, volvería
+                a responderte, volvería a buscarte
+                y volvería a elegirte.
+                Qué suerte la mía haberte encontrado, Danahi.
+            </p>
+
+            <p>🎵 Para esa casualidad que cambió tantas cosas ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Nunca Imaginé - Maycol Riddim y Ryan Castro"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Maycol+Riddim+Ryan+Castro+Nunca+Imagine"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
     if (day === 18) {
     modalExtra.innerHTML = `
         <div class="birthday-special">
@@ -688,6 +1262,258 @@ if (day === 12) {
         Escuchar en YouTube ❤️
     </a>
 </div>
+
+        </div>
+    `;
+}
+
+if (day === 19) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia19.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Si alguien me preguntara cuál es una de las cosas
+                más bonitas que me ha regalado la vida,
+                seguramente hablaría de ti. ❤️
+                De tu manera de mirarme, de tu sonrisa,
+                de cómo puedes hacer especial hasta el día
+                más sencillo y de todos esos detalles tuyos
+                que me enamoran sin que te des cuenta.
+                No eres solamente alguien con quien comparto
+                fotografías bonitas; eres la persona con quien
+                quiero seguir viviendo esos momentos.
+                Y entre tantas cosas hermosas que existen,
+                qué suerte haber encontrado algo tan bonito
+                en ti, mi Danahi.
+            </p>
+
+            <p>🎵 Para la cosa más bonita de mi vida ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="La cosa más bella - Eros Ramazzotti"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Eros+Ramazzotti+La+Cosa+Mas+Bella+video+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 20) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia20.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                No sé si te he contado suficientes veces lo bien
+                que me hace tenerte en mi vida. ❤️
+                Desde que llegaste, hasta los días más normales
+                tienen algo especial.
+                Me haces sonreír con un mensaje, me alegras
+                con una llamada y me haces feliz con esos pequeños
+                momentos que compartimos.
+                No quiero que pienses que todo lo bonito que siento
+                por ti se queda solamente en palabras.
+                Quiero demostrarte cada día que tu presencia
+                es uno de los regalos más lindos que tengo.
+                Gracias por hacerme tanto bien, mi Danahi.
+            </p>
+
+            <p>🎵 Porque tu amor me hace tanto bien ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Tu amor me hace tanto bien - Alejandro Fernández"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Alejandro+Fernandez+Tu+Amor+Me+Hace+Tanto+Bien"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 21) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia21.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Lo bonito de todo esto es que no siento que me
+                haya enamorado de ti una sola vez.
+                Siento que lo hago una y otra vez, en cada abrazo,
+                en cada beso, en cada conversación y en cada
+                pequeño detalle que descubro de ti. ❤️
+                A veces te miro y pienso en lo afortunado que soy
+                de tenerte a mi lado.
+                Y aunque ya conozco muchas de tus sonrisas,
+                todavía consigues hacer que me enamore un poquito más.
+                No quiero acostumbrarme a lo maravilloso que es
+                tenerte en mi vida.
+                Quiero seguir enamorándome de ti, mi Danahi.
+            </p>
+
+            <p>🎵 Y yo sigo enamorándome de ti ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Me Estoy Enamorando - La Mafia"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=La+Mafia+Me+Estoy+Enamorando"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 22) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia22.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Si tuviera que volver a elegir a alguien para
+                compartir mis días, mis sueños y mis momentos
+                más bonitos, volvería a elegirte a ti. ❤️
+                Porque eres tú quien consigue sacarme una sonrisa
+                con un simple mensaje, quien hace que extrañe
+                un abrazo y quien convierte los pequeños momentos
+                en recuerdos que quiero guardar para siempre.
+                No sé qué nos tiene preparado la vida,
+                pero sí sé con quién quiero descubrirlo.
+                Contigo, mi Danahi. Siempre quiero que seas tú.
+            </p>
+
+            <p>🎵 Porque entre tantas personas, eres tú ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Tú - Noelia"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Noelia+Tu+video+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
+
+if (day === 23) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia23.jpg"
+                alt="Un recuerdo de nosotros"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Hay canciones que dejan de ser solamente canciones
+                cuando comienzan a formar parte de nuestra historia.
+                Y esta siempre me llevará a aquel momento en el que
+                te pedí que fueras mi novia. ❤️
+
+                Desde entonces hemos compartido tantas cosas,
+                tantos abrazos, tantas risas y tantos recuerdos.
+                Pero si hay algo que quiero que sepas es que
+                no quiero solamente quererte en los momentos bonitos.
+                Quiero aprender a quererte cada día mejor,
+                acompañarte en tus sueños, celebrar tus logros
+                y construir contigo todo eso que todavía imaginamos.
+
+                Porque querernos no es solamente sentir bonito,
+                también es elegirnos, cuidarnos y crecer juntos.
+
+                Y yo quiero seguir queriéndote, mi Danahi.
+                Hoy, mañana y en todos los días que nos esperan.
+
+                Alex ❤️
+            </p>
+
+            <p>🎵 Una canción que siempre será parte de nosotros ❤️</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Querer querernos - Canserbero"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/results?search_query=Canserbero+Querer+Querernos+oficial"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
 
         </div>
     `;
