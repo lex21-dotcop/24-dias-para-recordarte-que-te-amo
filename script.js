@@ -471,6 +471,48 @@ function openSurprise(day) {
     // Contenido especial para cada sorpresa
 const modalExtra = document.getElementById("modalExtra");
 modalExtra.innerHTML = "";
+    if (day === 3) {
+    modalExtra.innerHTML = `
+        <div class="music-player">
+
+            <img
+                src="dia3.jpg"
+                alt="Un recuerdo de Danahi"
+                style="width:100%; max-width:380px; display:block; margin:20px auto; border-radius:15px;"
+            >
+
+            <p>
+                Esta foto de nosotros está entre mis favoritas. ❤️
+                La guardo con muchísimo cariño porque cada vez que la miro
+                recuerdo lo bonito que es tenerte a mi lado.
+                No sé si ese día te diste cuenta, pero yo estaba guardando
+                otro momento que algún día volvería a mirar con una sonrisa.
+                Me encanta tener recuerdos contigo, mi amor.
+            </p>
+
+            <p>🎵 Una canción para ti, mi Danahi</p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/U28pYrR8TI0"
+                title="Me Tiene Mal - Paulo Londra"
+                width="100%"
+                height="220"
+                style="border:0; border-radius:15px;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                href="https://www.youtube.com/watch?v=U28pYrR8TI0"
+                target="_blank"
+                rel="noopener noreferrer">
+                Escuchar en YouTube ❤️
+            </a>
+
+        </div>
+    `;
+}
 
 if (day === 4) {
     modalExtra.innerHTML = `
